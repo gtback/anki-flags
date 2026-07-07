@@ -16,6 +16,8 @@ Generates Anki flashcard decks for the flags of every country.
 
 Each card shows a flag on the front; the country name is revealed on the back.
 
+All decks import as subdecks of a single top-level **Flags** deck (Anki's `::` nesting). Study an individual region on its own, or study the whole **Flags** deck to review every flag at once.
+
 ## Prerequisites
 
 - Python 3.9+
