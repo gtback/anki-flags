@@ -22,9 +22,12 @@ FLAG_URL = "https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/{i
 
 CONTINENTS = ["Africa", "Asia", "Europe", "North America", "South America", "Oceania"]
 
+# Anki uses "::" as its deck-hierarchy separator, so every deck nests under a
+# shared top-level "Flags" parent. Studying the parent reviews all flags at
+# once, while each subdeck can still be studied on its own.
 DECK_DISPLAY_NAMES = {
-    **{c: f"Flags: {c}" for c in CONTINENTS},
-    "World Cup 2026": "Flags: 2026 FIFA World Cup",
+    **{c: f"Flags::{c}" for c in CONTINENTS},
+    "World Cup 2026": "Flags::2026 FIFA World Cup",
 }
 
 
